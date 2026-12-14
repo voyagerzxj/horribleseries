@@ -88,5 +88,6 @@
 | H05 | [*Rotten Romans*（腐朽的罗马人）](可怕的历史/H05_可怕的历史_Rotten_Romans.md) | 完成 |
 | H06 | [*Groovy Greeks*（时髦的希腊人）](可怕的历史/H06_可怕的历史_Groovy_Greeks.md) | 完成 |
 | H07 | [*Awesome Egyptians*（了不起的埃及人）](可怕的历史/H07_可怕的历史_Awesome_Egyptians.md) | 完成 |
+| H08 | [*Savage Stone Age*（野蛮的石器时代）](可怕的历史/H08_可怕的历史_Savage_Stone_Age.md) | 完成 |
 
 笔记由扫描版PDF逐页阅读整理，个别数字可能有误，请以原书为准。
