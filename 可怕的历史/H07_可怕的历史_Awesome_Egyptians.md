@@ -38,7 +38,7 @@
 | Live like an Egyptian | 像埃及人一样生活 | 101 |
 | Epilogue | 尾声 | 116 |
 
-本书与 H01 *Terrible Tudors* 同为 1993 年系列的第一批。
+本书与 H10 *Terrible Tudors* 同为 1993 年系列的第一批。
 
 ---
 
