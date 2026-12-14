@@ -86,5 +86,6 @@
 | H03 | [*Smashing Saxons*（了不起的撒克逊人）](可怕的历史/H03_可怕的历史_Smashing_Saxons.md) | 完成 |
 | H04 | [*Cut-Throat Celts*（割喉的凯尔特人）](可怕的历史/H04_可怕的历史_Cut-Throat_Celts.md) | 完成 |
 | H05 | [*Rotten Romans*（腐朽的罗马人）](可怕的历史/H05_可怕的历史_Rotten_Romans.md) | 完成 |
+| H06 | [*Groovy Greeks*（时髦的希腊人）](可怕的历史/H06_可怕的历史_Groovy_Greeks.md) | 完成 |
 
 笔记由扫描版PDF逐页阅读整理，个别数字可能有误，请以原书为准。
