@@ -91,5 +91,6 @@
 | H08 | [*Savage Stone Age*（野蛮的石器时代）](可怕的历史/H08_可怕的历史_Savage_Stone_Age.md) | 完成 |
 | H09 | [*Slimy Stuarts*（黏糊糊的斯图亚特王朝）](可怕的历史/H09_可怕的历史_Slimy_Stuarts.md) | 完成 |
 | H10 | [*Terrible Tudors*（可怕的都铎王朝）](可怕的历史/H10_可怕的历史_Terrible_Tudors.md) | 完成 |
+| H11 | [*Measly Middle Ages*（寒酸的中世纪）](可怕的历史/H11_可怕的历史_Measly_Middle_Ages.md) | 完成 |
 
 笔记由扫描版PDF逐页阅读整理，个别数字可能有误，请以原书为准。
