@@ -83,5 +83,6 @@
 |---|---|---|
 | H01 | [*Stormin' Normans*（凶猛的诺曼人）](可怕的历史/H01_可怕的历史_Stormin_Normans.md) | 完成 |
 | H02 | [*Vicious Vikings*（凶残的维京人）](可怕的历史/H02_可怕的历史_Vicious_Vikings.md) | 完成 |
+| H03 | [*Smashing Saxons*（了不起的撒克逊人）](可怕的历史/H03_可怕的历史_Smashing_Saxons.md) | 完成 |
 
 笔记由扫描版PDF逐页阅读整理，个别数字可能有误，请以原书为准。
