@@ -94,5 +94,6 @@
 | H11 | [*Measly Middle Ages*（寒酸的中世纪）](可怕的历史/H11_可怕的历史_Measly_Middle_Ages.md) | 完成 |
 | H12 | [*The Incredible Incas*（不可思议的印加人）](可怕的历史/H12_可怕的历史_Incredible_Incas.md) | 完成 |
 | H13 | [*The Angry Aztecs*（愤怒的阿兹特克人）](可怕的历史/H13_可怕的历史_Angry_Aztecs.md) | 完成 |
+| H14 | [*The Gorgeous Georgians*（华丽的乔治王时代）](可怕的历史/H14_可怕的历史_Gorgeous_Georgians.md) | 完成 |
 
 笔记由扫描版PDF逐页阅读整理，个别数字可能有误，请以原书为准。
