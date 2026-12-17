@@ -104,5 +104,6 @@
 | H21 | [*Gruesome Guides: Dublin*（恐怖导游：都柏林）](可怕的历史/H21_可怕的历史_Gruesome_Guides_Dublin.md) | 完成 |
 | H22 | [*Awful Egyptians*（糟糕的埃及人）](可怕的历史/H22_可怕的历史_Awful_Egyptians.md) | 完成 |
 | H23 | [*Even More Terrible Tudors*（更可怕的都铎王朝）](可怕的历史/H23_可怕的历史_Even_More_Terrible_Tudors.md) | 完成 |
+| H24 | [*The Ruthless Romans*（无情的罗马人）](可怕的历史/H24_可怕的历史_The_Ruthless_Romans.md) | 完成 |
 
 笔记由扫描版PDF逐页阅读整理，个别数字可能有误，请以原书为准。
