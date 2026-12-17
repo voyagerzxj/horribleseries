@@ -96,5 +96,6 @@
 | H13 | [*The Angry Aztecs*（愤怒的阿兹特克人）](可怕的历史/H13_可怕的历史_Angry_Aztecs.md) | 完成 |
 | H14 | [*The Gorgeous Georgians*（华丽的乔治王时代）](可怕的历史/H14_可怕的历史_Gorgeous_Georgians.md) | 完成 |
 | H15 | [*The Blitzed Brits*（挨炸的英国人）](可怕的历史/H15_可怕的历史_Blitzed_Brits.md) | 完成 |
+| H16 | [*Woeful Second World War*（悲惨的第二次世界大战）](可怕的历史/H16_可怕的历史_Woeful_Second_World_War.md) | 完成 |
 
 笔记由扫描版PDF逐页阅读整理，个别数字可能有误，请以原书为准。
