@@ -18,6 +18,7 @@
 | 出版 | Scholastic，London，1993 年初版（2001 年修订）；2007 年版 |
 | eISBN | 978 1407 13360 7 |
 | 本地文件 | 可怕的历史 Horrible Histories 章节小说书PDF/7.Awesome Egyptians (Deary Terry)-fdae603a2e02.pdf（123 页） |
+| 纸书扫描件 | 可怕的历史-PDF+MP3/Horrible Histories [PDF] 版本1/Deary-Hepplewhite The Awesome Egyptians (Horrible Histories) - 1994.pdf（67 页跨页扫描，无文字层）；版本2/The Awesome Egyptians.pdf（同一扫描的 132 页单页版）。是为 The Book People Ltd 制作的特供版（Scholastic 1993 年初版正文，ISBN 0 439 95433 9，丹麦 Norhaven 印刷）。笔者把扫描件逐页 OCR 后与电子版逐章对照，目录、章节和正文一致，没有发现增删（漫画、表格和侧排的年表在电子版里是图片，内容相同） |
 | 中文版 | 未见 |
 
 ## 目录

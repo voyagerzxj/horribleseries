@@ -19,6 +19,7 @@
 | eISBN | 978 1407 13334 8 |
 | 献词 | 献给罗南·帕特森，"一颗明星" |
 | 本地文件 | 可怕的历史 Horrible Histories 章节小说书PDF/18.Barmy British Empire (Terry Deary).pdf（125 页） |
+| 纸书扫描件 | 可怕的历史-PDF+MP3/Horrible Histories [PDF] 版本1/Deary, Terry - The Barmy British Empire (Horrible Histories) - 2002.PDF（66 页跨页扫描，无文字层）；版本2/The Barmy British Empire.pdf（同一扫描的 132 页单页版）。是为 The Book People Ltd 制作的特供版（Scholastic 2002 年初版正文，ISBN 0 439 95429 0，丹麦 Norhaven 印刷）。笔者把扫描件逐页 OCR 后与电子版逐章对照，目录、章节和正文一致，没有发现增删（漫画、表格和侧排的年表在电子版里是图片，内容相同） |
 | 中文版 | 未见 |
 
 ## 目录

@@ -18,6 +18,7 @@
 | 出版 | Scholastic，London，1994 年初版；2012 年电子版 |
 | eISBN | 978-1407133584 |
 | 本地文件 | 可怕的历史 Horrible Histories 章节小说书PDF/15.Blitzed Brits (Deary Terry).pdf（122 页） |
+| 纸书扫描件 | 可怕的历史-PDF+MP3/Horrible Histories [PDF] 版本1/Deary, Terry - The Blitzed Brits - 1994.PDF（67 页跨页扫描，无文字层）；版本2/The Blitzed Brits.pdf（同一扫描的 132 页单页版）。是为 The Book People Ltd 制作的特供版（Scholastic 1994 年初版正文，ISBN 0 439 95434 7，丹麦 Norhaven 印刷）。笔者把扫描件逐页 OCR 后与电子版逐章对照，目录、章节和正文一致，没有发现增删（漫画、表格和侧排的年表在电子版里是图片，内容相同） |
 | 中文版 | 未见 |
 
 ## 目录

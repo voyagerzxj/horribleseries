@@ -19,6 +19,7 @@
 | eISBN | 978 1407 13332 4 |
 | 献词 | 作者献给本和萨姆·戈克斯（"他们不是邪恶的维多利亚人——好吧，他们不是维多利亚人"）；绘者献给理查德·史密斯 |
 | 本地文件 | 可怕的历史 Horrible Histories 章节小说书PDF/19.Villainous Victorians (Deary Terry).pdf（112 页） |
+| 纸书扫描件 | 可怕的历史-PDF+MP3/Horrible Histories [PDF] 版本1/Deary, Terry - The Villainous Victorians (Horrible Histories) - 2004.PDF（67 页跨页扫描，无文字层）；版本2/The Villainous Victorians.pdf（同一扫描的 132 页单页版）。是为 The Book People Ltd 制作的特供版（Scholastic 2004 年初版正文，ISBN 0 439 95438 X，丹麦 Norhaven 印刷）。笔者把扫描件逐页 OCR 后与电子版逐章对照，目录、章节和正文一致，没有发现增删（漫画、表格和侧排的年表在电子版里是图片，内容相同） |
 | 中文版 | 未见 |
 
 ## 目录
